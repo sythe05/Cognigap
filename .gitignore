@@ -1,0 +1,15 @@
+﻿.venv/
+venv/
+node_modules/
+.next/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.env.local
+!*.env.example
+*.sqlite
+*.sqlite3
+backend/data/
+*.log
